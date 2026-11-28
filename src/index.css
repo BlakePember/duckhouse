@@ -102,6 +102,30 @@ button {
   flex-wrap: nowrap;
 }
 
+.dh-brand-cluster {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dh-back-link {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.dh-back-link:hover {
+  background: var(--bg-soft);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
 .dh-brand {
   display: flex;
   align-items: center;

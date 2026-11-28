@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookOpen, Edit3, Gamepad2, Globe, GraduationCap, Home, Moon, Sun, Volume2, VolumeX, Check, Wifi, WifiOff } from 'lucide-react';
+import {  ArrowLeft, BookOpen, Edit3, Gamepad2, Globe, GraduationCap, Home, Moon, Sun, Volume2, VolumeX, Check, Wifi, WifiOff } from 'lucide-react';
 import { useGame } from '../context/GameContext';
 import { assetUrl } from '../utils/routes';
 
@@ -35,13 +35,23 @@ export const Navbar: React.FC = () => {
   return (
     <header className="dh-navbar">
       <div className="dh-navbar-inner">
-        <button className="dh-brand" onClick={() => setPage('home')} type="button">
-          <img src={assetUrl('favicon.png')} alt="Duckhouse" className="dh-brand-logo" />
-          <div className="dh-brand-text">
-            <span className="dh-brand-title">Duckhouse</span>
-            <span className="dh-brand-sub">Bughouse × Duck Chess</span>
-          </div>
-        </button>
+        <div className="dh-brand-cluster">
+          <a
+            href="https://blakepember.net/"
+            className="dh-back-link"
+                title="Back to Blake Pember's Portfolio"
+            aria-label="Back to Portfolio"
+          >
+            <ArrowLeft size={15} />
+          </a>
+          <button className="dh-brand" onClick={() => setPage('home')} type="button">
+            <img src={assetUrl('favicon.png')} alt="Duckhouse" className="dh-brand-logo" />
+            <div className="dh-brand-text">
+              <span className="dh-brand-title">Duckhouse</span>
+              <span className="dh-brand-sub">Bughouse × Duck Chess</span>
+            </div>
+          </button>
+        </div>
 
         <nav className="dh-nav-links" aria-label="Main navigation">
           <button
